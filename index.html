@@ -1,0 +1,197 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Apology Letter</title>  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #f5e6e8, #e3d5ca);
+      font-family: Georgia, serif;
+      overflow: hidden;
+    }
+
+    .bg-decoration {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .dot, .heart {
+      position: absolute;
+      opacity: 0.35;
+      animation: floatUp 8s infinite ease-in-out;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      background: #ffffff;
+      border-radius: 50%;
+    }
+
+    .heart {
+      width: 10px;
+      height: 10px;
+      background: #f7b6c2;
+      transform: rotate(45deg);
+    }
+
+    .heart:before, .heart:after {
+      content: "";
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: #f7b6c2;
+      border-radius: 50%;
+    }
+
+    .heart:before { top: -5px; left: 0; }
+    .heart:after { left: -5px; top: 0; }
+
+    @keyframes floatUp {
+      0% { transform: translateY(20px) scale(1); opacity: 0; }
+      50% { opacity: 0.4; }
+      100% { transform: translateY(-200px) scale(1.2); opacity: 0; }
+    }
+
+    .envelope {
+      width: 320px;
+      height: 220px;
+      position: relative;
+      cursor: pointer;
+      perspective: 1000px;
+      z-index: 2;
+    }
+
+    .flap {
+      width: 100%;
+      height: 100%;
+      background: #d8a7b1;
+      position: absolute;
+      top: 0;
+      left: 0;
+      transform-origin: top;
+      transition: transform 0.7s ease;
+      clip-path: polygon(0 0, 50% 55%, 100% 0);
+      z-index: 3;
+    }
+
+    .body {
+      width: 100%;
+      height: 100%;
+      background: #fcd5ce;
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      z-index: 1;
+      border-radius: 5px;
+    }
+
+    .letter {
+      position: absolute;
+      width: 90%;
+      height: 90%;
+      background: white;
+      top: 5%;
+      left: 5%;
+      padding: 18px;
+      box-sizing: border-box;
+      transform: translateY(130%);
+      opacity: 0;
+      transition: transform 0.8s ease, opacity 0.5s ease;
+      overflow-y: auto;
+      border-radius: 6px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      font-size: 14px;
+      line-height: 1.6;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .envelope.open .flap {
+      transform: rotateX(180deg);
+    }
+
+    .envelope.open .letter {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .hint {
+      position: absolute;
+      bottom: -40px;
+      width: 100%;
+      text-align: center;
+      font-size: 13px;
+      color: #555;
+      font-style: italic;
+    }
+
+    .dino {
+      position: absolute;
+      width: 70px;
+      height: 70px;
+      z-index: 4;
+      animation: bounce 1.8s infinite ease-in-out;
+    }
+
+    .dino.left { left: -60px; bottom: 10px; }
+    .dino.right { right: -60px; top: 10px; animation-delay: 0.3s; }
+
+    @keyframes bounce {
+      0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}
+    }
+
+    svg{width:100%;height:100%;}
+  </style></head><body><div class="bg-decoration">
+  <div class="dot" style="left:10%; top:80%"></div>
+  <div class="dot" style="left:70%; top:85%"></div>
+  <div class="heart" style="left:20%; top:85%"></div>
+</div><div class="envelope" onclick="toggleEnvelope()">
+  <div class="flap"></div>
+  <div class="body"></div>  <div class="dino left">
+    <svg viewBox="0 0 100 100">
+      <ellipse cx="50" cy="60" rx="25" ry="18" fill="#7bc47f"/>
+      <circle cx="35" cy="40" r="12" fill="#7bc47f"/>
+      <circle cx="32" cy="38" r="2" fill="#000"/>
+    </svg>
+  </div>  <div class="dino right">
+    <svg viewBox="0 0 100 100">
+      <ellipse cx="50" cy="60" rx="25" ry="18" fill="#a3d9ff"/>
+      <circle cx="65" cy="40" r="12" fill="#a3d9ff"/>
+      <circle cx="68" cy="38" r="2" fill="#000"/>
+    </svg>
+  </div>  <div class="letter">
+    <p>bes.</p><p>i really don't know what to say anymore. however, this must be addressed asap. i've made so many mistakes these past few days, and that's kind of devastating and disappointing to think about—because what i wanted was to make happy memories with you, but in the process, due to my insufficiency and lack of self-awareness, the opposite happened. because of that, i saw you distance yourself from me, isolate yourself from everyone, and shed tears in silence. i hate myself for that, but i have to learn my lesson.</p>
+
+<p>the word "sorry" is no longer enough to make up for what i've done and caused you. i no longer wish to see you hurting because of me. that's why i'm going to evaluate myself and my actions first before doing or saying anything.</p>
+
+<p>i don't really know how i'll act with you after this, but i'll do my best to not let my uncontrolled emotions take over me again and cause you pain.</p>
+
+<p>i own up to my actions. but this time, i won't just say words of assurance about not making the same mistakes again—i'll prove it through my actions.</p>
+
+<p>— me</p>
+
+  </div>  <div class="hint">click the envelope</div>
+</div><audio id="bg-music" loop>
+  <source src="back-to-december.mp3" type="audio/mpeg">
+</audio><script>
+function toggleEnvelope(){
+  const envelope=document.querySelector('.envelope');
+  const music=document.getElementById('bg-music');
+  envelope.classList.toggle('open');
+  if(envelope.classList.contains('open')) music.play().catch(()=>{});
+  else {music.pause();music.currentTime=0;}
+}
+window.onload=()=>document.querySelector('.envelope').classList.remove('open');
+</script></body>
+</html>
